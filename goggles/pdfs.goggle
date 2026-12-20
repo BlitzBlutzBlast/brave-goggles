@@ -1,0 +1,22 @@
+! name: PDFs
+! description: Only PDF files. Strict: results that are not PDFs are removed.
+! public: false
+! author: BlitzBlutzBlast
+! homepage: https://github.com/BlitzBlutzBlast/brave-goggles
+! issues: https://github.com/BlitzBlutzBlast/brave-goggles/issues
+! license: MIT
+! avatar: #c62828
+
+! Strict mode: drop anything not matched below.
+$discard
+
+! URLs ending in .pdf, with or without a query string or fragment.
+.pdf|$boost=3
+.pdf^$boost=3
+.PDF|$boost=3
+.PDF^$boost=3
+
+! Common PDF download paths that don't end in .pdf.
+|https://arxiv.org/pdf/$boost=2
+/download/pdf/$boost=1
+/pdfs/$boost=1

@@ -1,0 +1,84 @@
+! name: Fediverse Social
+! description: Mastodon and the social fediverse (Misskey, Pixelfed and others). Strict: everything else is removed.
+! public: false
+! author: BlitzBlutzBlast
+! homepage: https://github.com/BlitzBlutzBlast/brave-goggles
+! issues: https://github.com/BlitzBlutzBlast/brave-goggles/issues
+! license: MIT
+! avatar: #6364ff
+
+! Strict mode: drop anything not matched below.
+$discard
+
+! Any server whose name starts with the software's name
+|https://mastodon.$boost=3
+|https://mstdn.$boost=3
+|https://masto.$boost=3
+|https://toot.$boost=3
+|https://pixelfed.$boost=3
+|https://misskey.$boost=3
+
+! --- Large Mastodon servers ---
+$boost=3,site=mastodon.social
+$boost=3,site=mastodon.online
+$boost=3,site=mastodon.world
+$boost=3,site=mstdn.social
+$boost=3,site=mas.to
+$boost=3,site=masto.ai
+$boost=3,site=fosstodon.org
+$boost=3,site=hachyderm.io
+$boost=3,site=infosec.exchange
+$boost=3,site=ioc.exchange
+$boost=3,site=techhub.social
+$boost=3,site=universeodon.com
+$boost=3,site=mastodon.art
+$boost=3,site=sigmoid.social
+$boost=3,site=mathstodon.xyz
+$boost=3,site=scholar.social
+$boost=3,site=journa.host
+$boost=3,site=newsie.social
+$boost=3,site=chaos.social
+$boost=3,site=troet.cafe
+$boost=3,site=mastodon.uno
+$boost=3,site=mstdn.jp
+$boost=3,site=mstdn.ca
+$boost=3,site=mastodon.green
+$boost=3,site=social.vivaldi.net
+$boost=3,site=toot.community
+$boost=3,site=aus.social
+$boost=3,site=mastodon.nz
+$boost=3,site=mastodon.scot
+$boost=3,site=mastodon.ie
+$boost=3,site=social.coop
+$boost=3,site=kolektiva.social
+$boost=3,site=tech.lgbt
+$boost=3,site=sfba.social
+$boost=3,site=c.im
+$boost=3,site=det.social
+$boost=3,site=norden.social
+$boost=3,site=social.linux.pizza
+$boost=3,site=mastodon.cloud
+$boost=3,site=front-end.social
+$boost=3,site=ruby.social
+$boost=3,site=phpc.social
+$boost=3,site=floss.social
+$boost=3,site=social.kernel.org
+$boost=3,site=wandering.shop
+$boost=3,site=zirk.us
+$boost=3,site=bsd.network
+
+! Spanish-language servers
+$boost=3,site=masto.es
+$boost=3,site=mast.lat
+$boost=3,site=mastodon.cr
+$boost=3,site=mastodon.la
+$boost=3,site=tkz.one
+
+! --- Other fediverse software ---
+$boost=3,site=pixelfed.social
+$boost=3,site=misskey.io
+$boost=3,site=misskey.social
+$boost=3,site=bookwyrm.social
+$boost=3,site=writefreely.org
+$boost=2,site=peertube.tv
+$boost=2,site=tilvids.com

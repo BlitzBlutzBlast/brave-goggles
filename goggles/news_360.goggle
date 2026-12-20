@@ -1,0 +1,211 @@
+! name: News 360
+! description: A broad, global view of the news in English and Spanish: wire services, international outlets, and center-left to center-right reporting. Removes hyper-partisan and conspiracy sites. Ranking only: other results still appear.
+! public: false
+! author: BlitzBlutzBlast
+! homepage: https://github.com/BlitzBlutzBlast/brave-goggles
+! issues: https://github.com/BlitzBlutzBlast/brave-goggles/issues
+! license: MIT
+! avatar: #b71c1c
+
+! ===================== ENGLISH =====================
+
+! --- Wire services and public broadcasters ---
+$boost=4,site=apnews.com
+$boost=4,site=reuters.com
+$boost=3,site=afp.com
+$boost=3,site=bbc.com
+$boost=3,site=bbc.co.uk
+$boost=3,site=npr.org
+$boost=3,site=pbs.org
+$boost=3,site=cbc.ca
+$boost=3,site=abc.net.au
+$boost=3,site=dw.com
+$boost=3,site=france24.com
+$boost=3,site=rfi.fr
+$boost=3,site=euronews.com
+$boost=3,site=nhk.or.jp
+$boost=3,site=rnz.co.nz
+$boost=3,site=rte.ie
+
+! --- US ---
+$boost=3,site=nytimes.com
+$boost=3,site=washingtonpost.com
+$boost=3,site=wsj.com
+$boost=3,site=abcnews.go.com
+$boost=2,site=cbsnews.com
+$boost=2,site=nbcnews.com
+$boost=2,site=cnn.com
+$boost=2,site=usatoday.com
+$boost=2,site=latimes.com
+$boost=2,site=bostonglobe.com
+$boost=2,site=miamiherald.com
+$boost=2,site=politico.com
+$boost=2,site=axios.com
+$boost=2,site=semafor.com
+$boost=2,site=thehill.com
+$boost=3,site=propublica.org
+$boost=2,site=csmonitor.com
+$boost=2,site=theatlantic.com
+$boost=2,site=newyorker.com
+$boost=2,site=vox.com
+$boost=2,site=thedispatch.com
+$boost=2,site=reason.com
+$boost=2,site=nationalreview.com
+$boost=2,site=bloomberg.com
+$boost=2,site=marketwatch.com
+$boost=2,site=themarkup.org
+$boost=2,site=404media.co
+
+! --- UK and Europe ---
+$boost=3,site=theguardian.com
+$boost=3,site=ft.com
+$boost=3,site=economist.com
+$boost=2,site=independent.co.uk
+$boost=2,site=news.sky.com
+$boost=2,site=thetimes.com
+$boost=2,site=telegraph.co.uk
+$boost=2,site=irishtimes.com
+$boost=2,site=politico.eu
+$boost=2,site=spiegel.de
+$boost=2,site=lemonde.fr
+$boost=2,site=kyivindependent.com
+$boost=2,site=meduza.io
+$boost=2,site=balkaninsight.com
+
+! --- Middle East, Africa, Asia, Oceania ---
+$boost=3,site=aljazeera.com
+$boost=2,site=timesofisrael.com
+$boost=2,site=haaretz.com
+$boost=2,site=al-monitor.com
+$boost=2,site=thenationalnews.com
+$boost=2,site=africanews.com
+$boost=2,site=allafrica.com
+$boost=2,site=mg.co.za
+$boost=2,site=dailymaverick.co.za
+$boost=2,site=thehindu.com
+$boost=2,site=indianexpress.com
+$boost=2,site=scroll.in
+$boost=2,site=dawn.com
+$boost=2,site=scmp.com
+$boost=2,site=japantimes.co.jp
+$boost=2,site=straitstimes.com
+$boost=2,site=rappler.com
+$boost=2,site=koreaherald.com
+$boost=2,site=smh.com.au
+$boost=2,site=theconversation.com
+
+! --- Foreign affairs and analysis ---
+$boost=2,site=foreignpolicy.com
+$boost=2,site=foreignaffairs.com
+$boost=2,site=cfr.org
+$boost=2,site=americasquarterly.org
+
+! ===================== ESPAÑOL =====================
+
+! --- Agencias y medios internacionales ---
+$boost=3,site=efe.com
+$boost=3,site=elpais.com
+/mundo/$boost=3,site=bbc.com
+|https://cnnespanol.cnn.com$boost=3
+|https://www.dw.com/es/$boost=3
+|https://www.france24.com/es/$boost=3
+|https://www.rfi.fr/es/$boost=3
+|https://www.nytimes.com/es/$boost=3
+|https://apnews.com/hub/noticias$boost=3
+$boost=2,site=univision.com
+$boost=2,site=telemundo.com
+
+! --- España ---
+$boost=3,site=abc.es
+$boost=2,site=elmundo.es
+$boost=2,site=lavanguardia.com
+$boost=2,site=eldiario.es
+$boost=2,site=elconfidencial.com
+$boost=2,site=rtve.es
+$boost=2,site=cadenaser.com
+$boost=2,site=elperiodico.com
+$boost=2,site=publico.es
+$boost=2,site=newtral.es
+$boost=2,site=maldita.es
+
+! --- Cuba ---
+$boost=3,site=eltoque.com
+$boost=3,site=14ymedio.com
+$boost=3,site=diariodecuba.com
+$boost=2,site=cubanet.org
+$boost=2,site=periodismodebarrio.org
+$boost=2,site=elestornudo.com
+$boost=2,site=elnuevoherald.com
+$boost=1,site=cibercuba.com
+
+! --- México y Centroamérica ---
+$boost=2,site=eluniversal.com.mx
+$boost=2,site=jornada.com.mx
+$boost=2,site=proceso.com.mx
+$boost=2,site=animalpolitico.com
+$boost=2,site=milenio.com
+$boost=2,site=elfinanciero.com.mx
+$boost=2,site=elfaro.net
+$boost=2,site=confidencial.digital
+$boost=2,site=plazapublica.com.gt
+$boost=2,site=laprensa.hn
+$boost=2,site=nacion.com
+
+! --- Sudamérica y Caribe ---
+$boost=2,site=infobae.com
+$boost=2,site=clarin.com
+$boost=2,site=lanacion.com.ar
+$boost=2,site=pagina12.com.ar
+$boost=2,site=eltiempo.com
+$boost=2,site=elespectador.com
+$boost=2,site=semana.com
+$boost=2,site=latercera.com
+$boost=2,site=emol.com
+$boost=2,site=ciperchile.cl
+$boost=2,site=elcomercio.pe
+$boost=2,site=ojo-publico.com
+$boost=2,site=efectococuyo.com
+$boost=2,site=elpitazo.net
+$boost=2,site=armando.info
+$boost=2,site=talcualdigital.com
+$boost=2,site=elnuevodia.com
+$boost=2,site=diariolibre.com
+$boost=2,site=listindiario.com
+
+! ===================== REMOVED =====================
+! Hyper-partisan, conspiracy and misinformation sites.
+
+$discard,site=breitbart.com
+$discard,site=newsmax.com
+$discard,site=oann.com
+$discard,site=thegatewaypundit.com
+$discard,site=infowars.com
+$discard,site=naturalnews.com
+$discard,site=dailywire.com
+$discard,site=theblaze.com
+$discard,site=westernjournal.com
+$discard,site=dailycaller.com
+$discard,site=thefederalist.com
+$discard,site=zerohedge.com
+$discard,site=theepochtimes.com
+$discard,site=ntd.com
+$discard,site=redstate.com
+$discard,site=townhall.com
+$discard,site=pjmedia.com
+$discard,site=twitchy.com
+$discard,site=americanthinker.com
+$discard,site=bongino.com
+$discard,site=lifesitenews.com
+$discard,site=newsbusters.org
+$discard,site=dailysignal.com
+$discard,site=bizpacreview.com
+$discard,site=waynedupree.com
+$discard,site=thepostmillennial.com
+$discard,site=okdiario.com
+$discard,site=libertaddigital.com
+$discard,site=periodistadigital.com
+$discard,site=esdiario.com
+$discard,site=eldiestro.es
+$discard,site=lagaceta.eu
+$discard,site=mediterraneodigital.com
+$discard,site=elmanifiesto.com

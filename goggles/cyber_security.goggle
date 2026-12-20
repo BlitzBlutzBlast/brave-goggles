@@ -1,0 +1,91 @@
+! name: Cyber Security
+! description: Boosts cyber security news, threat research, advisories and vulnerability databases (English, plus a few Spanish sources). Ranking only: other results still appear.
+! public: false
+! author: BlitzBlutzBlast
+! homepage: https://github.com/BlitzBlutzBlast/brave-goggles
+! issues: https://github.com/BlitzBlutzBlast/brave-goggles/issues
+! license: MIT
+! avatar: #212121
+
+! --- Security news ---
+$boost=4,site=krebsonsecurity.com
+$boost=4,site=bleepingcomputer.com
+$boost=4,site=therecord.media
+$boost=4,site=risky.biz
+$boost=3,site=darkreading.com
+$boost=3,site=securityweek.com
+$boost=3,site=cyberscoop.com
+$boost=3,site=helpnetsecurity.com
+$boost=3,site=securityaffairs.com
+$boost=3,site=infosecurity-magazine.com
+$boost=3,site=scworld.com
+$boost=3,site=thehackernews.com
+$boost=3,site=databreaches.net
+$boost=3,site=404media.co
+/security/$boost=3,site=arstechnica.com
+/security/$boost=3,site=theregister.com
+/category/security/$boost=3,site=wired.com
+/security/$boost=2,site=techcrunch.com
+/security/$boost=2,site=zdnet.com
+$boost=2,site=lwn.net
+
+! --- Researchers and blogs ---
+$boost=4,site=schneier.com
+$boost=3,site=troyhunt.com
+$boost=3,site=grahamcluley.com
+$boost=3,site=citizenlab.ca
+$boost=3,site=googleprojectzero.blogspot.com
+$boost=3,site=objective-see.org
+$boost=3,site=taosecurity.blogspot.com
+$boost=2,site=eff.org
+
+! --- Vendor threat research ---
+$boost=3,site=unit42.paloaltonetworks.com
+$boost=3,site=blog.talosintelligence.com
+$boost=3,site=securelist.com
+$boost=3,site=welivesecurity.com
+$boost=3,site=research.checkpoint.com
+$boost=3,site=news.sophos.com
+$boost=3,site=thedfirreport.com
+$boost=3,site=huntress.com
+/research/$boost=3,site=recordedfuture.com
+/blog/topics/threat-intelligence/$boost=3,site=cloud.google.com
+/security/blog/$boost=3,site=microsoft.com
+/blog/$boost=2,site=rapid7.com
+/research/$boost=2,site=portswigger.net
+/blog/$boost=2,site=crowdstrike.com
+/blog/$boost=2,site=sentinelone.com
+/blog/$boost=2,site=trendmicro.com
+/blog/$boost=2,site=cloudflare.com
+
+! --- Advisories, vulnerabilities and frameworks ---
+$boost=4,site=cisa.gov
+$boost=4,site=nvd.nist.gov
+$boost=3,site=cve.org
+$boost=3,site=cve.mitre.org
+$boost=3,site=attack.mitre.org
+$boost=3,site=ncsc.gov.uk
+$boost=3,site=cyber.gov.au
+$boost=3,site=isc.sans.edu
+$boost=3,site=sans.org
+$boost=3,site=owasp.org
+$boost=3,site=exploit-db.com
+$boost=3,site=seclists.org
+$boost=2,site=packetstormsecurity.com
+/advisories/$boost=2,site=github.com
+$boost=2,site=osv.dev
+$boost=2,site=first.org
+$boost=2,site=cert.org
+
+! --- Spanish-language sources ---
+$boost=3,site=unaaldia.hispasec.com
+$boost=3,site=incibe.es
+$boost=3,site=ccn-cert.cni.es
+$boost=2,site=segu-info.com.ar
+$boost=2,site=derechosdigitales.org
+
+! --- Community ---
+/r/netsec/$boost=2,site=reddit.com
+/r/cybersecurity/$boost=2,site=reddit.com
+$boost=2,site=security.stackexchange.com
+$boost=2,site=infosec.exchange

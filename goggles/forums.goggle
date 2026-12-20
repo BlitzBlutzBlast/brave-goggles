@@ -1,0 +1,93 @@
+! name: Forums
+! description: Boosts forum threads and discussion sites from around the web (Reddit, Stack Exchange, Hacker News, Discourse, phpBB and others), in English and Spanish. Ranking only: other results still appear.
+! public: false
+! author: BlitzBlutzBlast
+! homepage: https://github.com/BlitzBlutzBlast/brave-goggles
+! issues: https://github.com/BlitzBlutzBlast/brave-goggles/issues
+! license: MIT
+! avatar: #ef6c00
+
+! --- Big discussion sites ---
+/comments/$boost=4,site=reddit.com
+$boost=2,site=reddit.com
+$boost=3,site=stackexchange.com
+$boost=3,site=stackoverflow.com
+$boost=3,site=superuser.com
+$boost=3,site=serverfault.com
+$boost=3,site=askubuntu.com
+$boost=3,site=mathoverflow.net
+$boost=3,site=news.ycombinator.com
+$boost=3,site=lobste.rs
+$boost=3,site=tildes.net
+$boost=3,site=metafilter.com
+$boost=2,site=slashdot.org
+$boost=2,site=lemmy.world
+$boost=2,site=lemmy.ml
+/discussions/$boost=2,site=github.com
+
+! --- Well-known standalone forums ---
+$boost=3,site=forums.macrumors.com
+$boost=3,site=xdaforums.com
+$boost=3,site=forum.xda-developers.com
+$boost=3,site=forums.tomshardware.com
+$boost=3,site=linustechtips.com
+$boost=3,site=forums.anandtech.com
+$boost=3,site=hardforum.com
+$boost=3,site=forum.level1techs.com
+$boost=3,site=bbs.archlinux.org
+$boost=3,site=forums.debian.net
+$boost=3,site=discourse.ubuntu.com
+$boost=3,site=forums.freebsd.org
+$boost=3,site=community.home-assistant.io
+$boost=3,site=forum.obsidian.md
+$boost=3,site=forums.raspberrypi.com
+$boost=3,site=forum.arduino.cc
+$boost=3,site=eevblog.com
+$boost=3,site=head-fi.org
+$boost=3,site=audiosciencereview.com
+$boost=3,site=avsforum.com
+$boost=3,site=resetera.com
+$boost=3,site=forums.somethingawful.com
+$boost=3,site=bogleheads.org
+$boost=3,site=forum.wordreference.com
+$boost=3,site=chowhound.com
+$boost=3,site=flyertalk.com
+$boost=3,site=fodors.com
+$boost=3,site=garden.org
+$boost=3,site=thegardenweb.com
+$boost=3,site=bikeforums.net
+$boost=3,site=thehulltruth.com
+$boost=3,site=community.brave.app
+
+! Spanish-language forums
+$boost=3,site=mediavida.com
+$boost=3,site=forocoches.com
+$boost=3,site=foro.elhacker.net
+$boost=3,site=forosdelweb.com
+$boost=3,site=htcmania.com
+$boost=3,site=foromtb.com
+$boost=3,site=burbuja.info
+
+! --- Generic forum URL patterns ---
+! phpBB, vBulletin, XenForo, Discourse, Invision, SMF, MyBB
+viewtopic.php$boost=2
+showthread.php$boost=2
+/threads/$boost=2
+/thread/$boost=2
+/forum/$boost=2
+/forums/$boost=2
+/foro/$boost=2
+/foros/$boost=2
+/topic/$boost=2
+/topics/$boost=2
+/t/$boost=1
+/discussion/$boost=1
+index.php?topic=$boost=2
+|https://forum.$boost=2
+|https://forums.$boost=2
+|https://community.$boost=1
+|https://discourse.$boost=2
+|https://discuss.$boost=2
+|https://bbs.$boost=2
+|https://foro.$boost=2
+|https://foros.$boost=2

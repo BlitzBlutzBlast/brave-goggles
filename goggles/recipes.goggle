@@ -1,0 +1,93 @@
+! name: Recipes
+! description: Recipes from well-tested, high-quality cooking sites (English, plus a few Spanish-language ones); pushes down recipe spam and aggregators. Ranking only: other results still appear.
+! public: false
+! author: BlitzBlutzBlast
+! homepage: https://github.com/BlitzBlutzBlast/brave-goggles
+! issues: https://github.com/BlitzBlutzBlast/brave-goggles/issues
+! license: MIT
+! avatar: #f9a825
+
+! --- Test kitchens and food publications ---
+$boost=4,site=seriouseats.com
+$boost=4,site=americastestkitchen.com
+$boost=4,site=cooksillustrated.com
+$boost=4,site=cookscountry.com
+$boost=4,site=cooking.nytimes.com
+$boost=4,site=kingarthurbaking.com
+$boost=3,site=bonappetit.com
+$boost=3,site=epicurious.com
+$boost=3,site=food52.com
+$boost=3,site=thekitchn.com
+$boost=3,site=simplyrecipes.com
+$boost=3,site=bbcgoodfood.com
+|https://www.bbc.co.uk/food/$boost=3
+/food/$boost=3,site=theguardian.com
+$boost=3,site=saveur.com
+$boost=3,site=chefsteps.com
+$boost=3,site=ottolenghi.co.uk
+$boost=2,site=jamieoliver.com
+$boost=2,site=foodnetwork.com
+$boost=2,site=eatingwell.com
+$boost=1,site=allrecipes.com
+
+! --- Trusted independent recipe writers ---
+$boost=4,site=smittenkitchen.com
+$boost=4,site=budgetbytes.com
+$boost=4,site=thewoksoflife.com
+$boost=4,site=justonecookbook.com
+$boost=4,site=maangchi.com
+$boost=4,site=recipetineats.com
+$boost=4,site=sallysbakingaddiction.com
+$boost=4,site=theperfectloaf.com
+$boost=3,site=minimalistbaker.com
+$boost=3,site=cookieandkate.com
+$boost=3,site=loveandlemons.com
+$boost=3,site=rainbowplantlife.com
+$boost=3,site=hebbarskitchen.com
+$boost=3,site=indianhealthyrecipes.com
+$boost=3,site=hot-thai-kitchen.com
+$boost=3,site=chinasichuanfood.com
+$boost=3,site=davidlebovitz.com
+$boost=3,site=alexandracooks.com
+$boost=3,site=spendwithpennies.com
+$boost=3,site=onceuponachef.com
+$boost=3,site=kenjilopezalt.com
+$boost=3,site=thefoodlab.com
+$boost=3,site=feastingathome.com
+$boost=3,site=themediterraneandish.com
+
+! --- Latin American and Spanish cooking ---
+$boost=4,site=patijinich.com
+$boost=4,site=mexicoinmykitchen.com
+$boost=4,site=isabeleats.com
+$boost=4,site=laylita.com
+$boost=4,site=mycolombianrecipes.com
+$boost=3,site=recetasderechupete.com
+$boost=3,site=directoalpaladar.com
+$boost=3,site=recetasgratis.net
+$boost=3,site=hogarmania.com
+$boost=3,site=cocinafacil.com.mx
+$boost=3,site=kiwilimon.com
+$boost=3,site=cookingwithnonna.com
+$boost=3,site=spanishsabores.com
+$boost=3,site=thespruceeats.com
+
+! --- Cooking forums ---
+/r/cooking/$boost=2,site=reddit.com
+/r/seriouseats/$boost=2,site=reddit.com
+/r/baking/$boost=2,site=reddit.com
+$boost=2,site=cooking.stackexchange.com
+$boost=2,site=eggheadforum.com
+$boost=2,site=thefreshloaf.com
+
+! --- Spam and aggregators ---
+$discard,site=pinterest.com
+$discard,site=pinterest.es
+$discard,site=pinterest.com.mx
+$downrank=3,site=yummly.com
+$downrank=3,site=recipes.net
+$downrank=3,site=msn.com
+$downrank=2,site=food.com
+$downrank=2,site=tasty.co
+$downrank=2,site=delish.com
+$downrank=2,site=tasteofhome.com

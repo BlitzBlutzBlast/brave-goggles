@@ -1,0 +1,32 @@
+! name: Usenet/Archive
+! description: Usenet archives and Internet Archive collections (books, audio, video, software, texts), not the Wayback Machine. Strict: everything else is removed.
+! public: false
+! author: BlitzBlutzBlast
+! homepage: https://github.com/BlitzBlutzBlast/brave-goggles
+! issues: https://github.com/BlitzBlutzBlast/brave-goggles/issues
+! license: MIT
+! avatar: #5d4037
+
+! Strict mode: drop anything not matched below.
+$discard
+
+! --- Internet Archive collections ---
+! Item and collection pages, not web.archive.org snapshots.
+|https://archive.org/details/$boost=3
+|https://archive.org/stream/$boost=2
+|https://archive.org/download/$boost=2
+$boost=2,site=scholar.archive.org
+$boost=2,site=openlibrary.org
+
+! --- Usenet archives ---
+$boost=3,site=usenetarchives.com
+$boost=3,site=narkive.com
+$boost=3,site=olduse.net
+$boost=2,site=novabbs.com
+$boost=2,site=computer-programming-forum.com
+! Google Groups still hosts the historical Usenet archive (read only).
+|https://groups.google.com/g/$boost=3
+
+! --- Early-internet text archives ---
+$boost=2,site=textfiles.com
+$boost=1,site=bitsavers.org

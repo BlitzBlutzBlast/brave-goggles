@@ -1,0 +1,80 @@
+! name: Jobs
+! description: Job listings straight from company career pages and applicant-tracking systems (Greenhouse, Lever, Ashby, Workday and others); pushes down job-spam aggregators. Ranking only: other results still appear. Tip: use Brave's "Past month" time filter alongside it.
+! public: false
+! author: BlitzBlutzBlast
+! homepage: https://github.com/BlitzBlutzBlast/brave-goggles
+! issues: https://github.com/BlitzBlutzBlast/brave-goggles/issues
+! license: MIT
+! avatar: #00695c
+
+! --- Applicant-tracking systems that host company job posts ---
+$boost=4,site=greenhouse.io
+$boost=4,site=lever.co
+$boost=4,site=ashbyhq.com
+$boost=4,site=myworkdayjobs.com
+$boost=4,site=myworkdaysite.com
+$boost=4,site=smartrecruiters.com
+$boost=4,site=apply.workable.com
+$boost=4,site=jobvite.com
+$boost=4,site=icims.com
+$boost=4,site=recruitee.com
+$boost=4,site=breezy.hr
+$boost=4,site=teamtailor.com
+$boost=4,site=jobs.personio.de
+$boost=4,site=jobs.personio.com
+$boost=4,site=ats.rippling.com
+$boost=4,site=applytojob.com
+$boost=4,site=bamboohr.com
+$boost=4,site=successfactors.com
+$boost=4,site=taleo.net
+$boost=4,site=oraclecloud.com
+$boost=4,site=ultipro.com
+$boost=4,site=paylocity.com
+$boost=4,site=workforcenow.adp.com
+$boost=4,site=pinpointhq.com
+$boost=3,site=workatastartup.com
+$boost=3,site=wellfound.com
+
+! --- Public-sector, education and nonprofit boards ---
+$boost=4,site=usajobs.gov
+$boost=3,site=governmentjobs.com
+$boost=3,site=higheredjobs.com
+/jobs/$boost=3,site=chronicle.com
+$boost=3,site=idealist.org
+$boost=3,site=schoolspring.com
+$boost=3,site=k12jobspot.com
+$boost=3,site=careers.un.org
+$boost=3,site=unjobs.org
+
+! --- Company career pages ---
+|https://careers.$boost=3
+|https://jobs.$boost=3
+/careers/$boost=3
+/career/$boost=2
+/jobs/$boost=2
+/job/$boost=2
+/empleo/$boost=2
+/empleos/$boost=2
+/trabaja-con-nosotros$boost=2
+/join-us$boost=2
+/open-positions$boost=2
+
+! --- Aggregators and job spam ---
+$downrank=3,site=talent.com
+$downrank=3,site=jooble.org
+$downrank=3,site=lensa.com
+$downrank=3,site=jobrapido.com
+$downrank=3,site=bebee.com
+$downrank=3,site=jobsora.com
+$downrank=3,site=whatjobs.com
+$downrank=3,site=learn4good.com
+$downrank=3,site=jobilize.com
+$downrank=3,site=jobleads.com
+$downrank=3,site=salary.com
+$downrank=2,site=ziprecruiter.com
+$downrank=2,site=simplyhired.com
+$downrank=2,site=careerbuilder.com
+$downrank=2,site=monster.com
+$downrank=2,site=adzuna.com
+$downrank=1,site=indeed.com
+$downrank=1,site=glassdoor.com

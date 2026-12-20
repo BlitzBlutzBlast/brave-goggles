@@ -1,0 +1,110 @@
+! name: Academic
+! description: Universities (.edu and international equivalents), journals, preprint servers and research databases, in English and Spanish. Strict: everything else is removed.
+! public: false
+! author: BlitzBlutzBlast
+! homepage: https://github.com/BlitzBlutzBlast/brave-goggles
+! issues: https://github.com/BlitzBlutzBlast/brave-goggles/issues
+! license: MIT
+! avatar: #1565c0
+
+! Strict mode: drop anything not matched below.
+$discard
+
+! --- University domains ---
+$boost=3,site=edu
+$boost=2,site=ac.uk
+$boost=2,site=edu.au
+$boost=2,site=ac.nz
+$boost=2,site=ac.jp
+$boost=2,site=ac.za
+$boost=2,site=ac.in
+$boost=2,site=edu.mx
+$boost=2,site=edu.co
+$boost=2,site=edu.ar
+$boost=2,site=edu.pe
+$boost=2,site=edu.ec
+$boost=2,site=edu.uy
+$boost=2,site=edu.cu
+$boost=2,site=edu.ve
+$boost=2,site=edu.bo
+$boost=2,site=edu.py
+$boost=2,site=edu.sv
+$boost=2,site=edu.gt
+$boost=2,site=edu.do
+$boost=2,site=uchile.cl
+$boost=2,site=puc.cl
+$boost=2,site=unam.mx
+$boost=2,site=uba.ar
+$boost=2,site=ucm.es
+$boost=2,site=uam.es
+$boost=2,site=ub.edu
+$boost=2,site=uv.es
+$boost=2,site=us.es
+$boost=2,site=ugr.es
+$boost=2,site=csic.es
+$boost=2,site=utoronto.ca
+$boost=2,site=ubc.ca
+$boost=2,site=mcgill.ca
+$boost=2,site=ethz.ch
+$boost=2,site=epfl.ch
+$boost=2,site=mpg.de
+
+! --- Preprints and open repositories ---
+$boost=3,site=arxiv.org
+$boost=3,site=biorxiv.org
+$boost=3,site=medrxiv.org
+$boost=3,site=ssrn.com
+$boost=3,site=osf.io
+$boost=2,site=zenodo.org
+$boost=2,site=hal.science
+$boost=2,site=nber.org
+$boost=2,site=repec.org
+$boost=2,site=philpapers.org
+$boost=2,site=scholar.archive.org
+
+! --- Databases and indexes ---
+$boost=3,site=pubmed.ncbi.nlm.nih.gov
+/pmc/$boost=3,site=ncbi.nlm.nih.gov
+$boost=3,site=pmc.ncbi.nlm.nih.gov
+$boost=3,site=europepmc.org
+$boost=3,site=jstor.org
+$boost=2,site=semanticscholar.org
+$boost=2,site=openalex.org
+$boost=2,site=eric.ed.gov
+$boost=2,site=doi.org
+$boost=2,site=doaj.org
+$boost=1,site=researchgate.net
+
+! Spanish-language academic databases
+$boost=3,site=scielo.org
+$boost=3,site=redalyc.org
+$boost=3,site=dialnet.unirioja.es
+$boost=2,site=latindex.org
+$boost=2,site=clacso.org
+
+! --- Journals and academic publishers ---
+$boost=2,site=nature.com
+$boost=2,site=science.org
+$boost=2,site=cell.com
+$boost=2,site=thelancet.com
+$boost=2,site=nejm.org
+$boost=2,site=bmj.com
+$boost=2,site=jamanetwork.com
+$boost=2,site=plos.org
+$boost=2,site=pnas.org
+$boost=2,site=link.springer.com
+$boost=2,site=sciencedirect.com
+$boost=2,site=onlinelibrary.wiley.com
+$boost=2,site=tandfonline.com
+$boost=2,site=journals.sagepub.com
+$boost=2,site=academic.oup.com
+$boost=2,site=cambridge.org
+$boost=2,site=journals.uchicago.edu
+$boost=2,site=annualreviews.org
+$boost=2,site=frontiersin.org
+$boost=2,site=mdpi.com
+$boost=2,site=ieeexplore.ieee.org
+$boost=2,site=dl.acm.org
+$boost=2,site=aps.org
+$boost=2,site=iop.org
+$boost=2,site=acs.org

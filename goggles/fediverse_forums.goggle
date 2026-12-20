@@ -1,0 +1,67 @@
+! name: Fediverse Forums
+! description: Lemmy, PieFed and Mbin discussions. Strict: everything else is removed.
+! public: false
+! author: BlitzBlutzBlast
+! homepage: https://github.com/BlitzBlutzBlast/brave-goggles
+! issues: https://github.com/BlitzBlutzBlast/brave-goggles/issues
+! license: MIT
+! avatar: #00bc8c
+
+! Strict mode: drop anything not matched below.
+$discard
+
+! Any server whose name starts with the software's name
+|https://lemmy.$boost=3
+|https://piefed.$boost=3
+|https://feddit.$boost=3
+|https://mbin.$boost=3
+|https://kbin.$boost=3
+
+! --- Large Lemmy servers ---
+$boost=3,site=lemmy.world
+$boost=3,site=lemmy.ml
+$boost=3,site=sh.itjust.works
+$boost=3,site=beehaw.org
+$boost=3,site=programming.dev
+$boost=3,site=lemmy.ca
+$boost=3,site=lemmy.dbzer0.com
+$boost=3,site=lemmy.zip
+$boost=3,site=lemmy.today
+$boost=3,site=lemmy.blahaj.zone
+$boost=3,site=feddit.org
+$boost=3,site=feddit.uk
+$boost=3,site=feddit.nl
+$boost=3,site=feddit.it
+$boost=3,site=feddit.cl
+$boost=3,site=slrpnk.net
+$boost=3,site=discuss.tchncs.de
+$boost=3,site=lemmy.sdf.org
+$boost=3,site=startrek.website
+$boost=3,site=mander.xyz
+$boost=3,site=reddthat.com
+$boost=3,site=lemmings.world
+$boost=3,site=infosec.pub
+$boost=3,site=aussie.zone
+$boost=3,site=midwest.social
+$boost=3,site=jlai.lu
+$boost=3,site=lemmy.eco.br
+$boost=3,site=lemmy.nz
+$boost=3,site=lemmy.one
+$boost=3,site=quokk.au
+$boost=3,site=ani.social
+$boost=3,site=lemmy.wtf
+$boost=3,site=sopuli.xyz
+$boost=3,site=lemmy.cafe
+
+! --- PieFed servers ---
+$boost=3,site=piefed.social
+$boost=3,site=piefed.world
+$boost=3,site=piefed.ca
+$boost=3,site=piefed.blahaj.zone
+$boost=3,site=feddit.online
+
+! --- Mbin / kbin servers ---
+$boost=3,site=fedia.io
+$boost=3,site=kbin.earth
+$boost=3,site=kbin.melroy.org
+$boost=3,site=kbin.run
